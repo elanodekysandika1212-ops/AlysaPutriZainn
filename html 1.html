@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alysa Putri Zain</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font estetik -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cnd.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+<div id="particles-js"></div>
+    <!-- AUDIO BACKSOUND -->
+    <audio id="bg-music" loop>
+        <source src="Sal Priadi - Mesra-mesraannya kecil-kecilan dulu  Lirik Lagu - Indolirik.mp3" type="audio/mp3">
+    </audio>
+    
+    <!-- ... kode gate dan konten lainnya ... -->
+    <!-- AUDIO BACKSOUND -->
+    <audio id="bg-music" loop>
+        <source src="song.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- 1. GATE KODE RAHASIA -->
+    <div id="gate-container" class="gate-overlay">
+        <div class="gate-card">
+            <div class="icon-check">✓</div>
+            <p class="subtitle">FOR YOUR EYES ONLY, LITERALLY</p>
+            <h2>Enter Your Secret Code</h2>
+            <p class="description">Something's been waiting right past the surface, just for you.</p>
+            
+            <div class="code-inputs">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+                <input type="text" maxlength="1" class="code-input">
+            </div>
+
+            <button id="unlock-btn">Unlock it →</button>
+            <p id="error-msg" class="error-text"></p>
+        </div>
+    </div>
+
+    <!-- 2. HALAMAN UTAMA (DITAMPILKAN SETELAH KODE BENAR) -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Navbar Minimalis -->
+        <nav class="navbar">
+            <div class="logo">Alysa Putri Zain</div>
+            <div class="nav-links">
+                <a href="#surface">Surface</a>
+                <a href="#memories">Our Memories</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#letter">The Letter</a>
+                <a href="#wishes">Wishes</a>
+            </div>
+        </nav>
+
+        <!-- Section 1: Surface (Hero) -->
+        <section id="surface" class="hero-section">
+            <p class="tagline">— A MESSAGE CARRIED IN ON THE TIDE, FOR YOU</p>
+            <h1 class="main-title">Happy Birthday, <br><em>My Favorite Person</em></h1>
+            <p class="hero-desc">Somewhere past the breakers, there's a letter that's been waiting for today. Scroll down — the tide is coming in, and it brought something special for <strong>you</strong>.</p>
+            <div class="hero-buttons">
+                <a href="#memories" class="btn-primary">Begin the Descent ↓</a>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Memories -->
+        <section id="memories" class="memories-section">
+            <p class="section-tag">THE DESCENT BEGINS. ARE YOU READY?</p>
+            <h2 class="section-title">Chapters from <em>our story</em></h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span>2m below surface</span>
+                    <h3>Where It All Started</h3>
+                    <p>That moment when everything just clicked and suddenly made sense.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>8m below surface</span>
+                    <h3>The Quiet Days</h3>
+                    <p>Just you, me, and those simple moments that ended up meaning everything.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Gallery -->
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title">A few of <em>my favorite shots</em> of you</h2>
+            <p class="section-desc">Tap any photo to look closer.</p>
+            <div class="grid-gallery">
+                <!-- Ganti 'foto1.jpg' dengan file fotomu sendiri -->
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 11.31.28 (1).jpeg" alt="Foto 1"><p>One smile from you can fix my whole day.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 11.31.28 (2).jpeg" alt="Foto 2"><p>You're the reason my heart feels so full.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 11.31.28 (3).jpeg" alt="Foto 3"><p>Every second with you is my favorite.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 11.31.28.jpeg" alt="Foto 4"><p>Some people search for happiness, I found mine in you.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 12.37.56.jpeg" alt="Foto 5"><p>My world.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 12.37.56 (1).jpeg" alt="Foto 6"><p>Favorite person.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 12.37.56 (2).jpeg" alt="Foto 7"><p>You are my dream.</p></div>
+                <div class="gallery-card"><img src="WhatsApp Image 2026-07-27 at 12.37.57.jpeg" alt="Foto 8"><p>My sweet girlfriend</p></div>
+            </div>
+        </section>
+
+        <!-- Section 4: The Letter (Surat Botol) -->
+        <section id="letter" class="letter-section">
+            <p class="section-tag">A BOTTLE, FINALLY ASHORE FOR YOU</p>
+            <h2 class="section-title">Open when <em>found</em></h2>
+            
+            <div class="bottle-container" id="bottle-trigger">
+                <div class="bottle-icon">🍾</div>
+                <p>▼ TAP THE BOTTLE TO OPEN IT</p>
+            </div>
+
+            <div id="secret-letter" class="letter-box hidden">
+                <h3>Dear You,</h3>
+                <p>I wanted to send this the way old sailors used to send word home — sealed up, set adrift, and trusted to find its way to you.</p>
+                <p>Honestly, today is your day. I hope it feels exactly like that: unhurried, warm, and full of small good things. You literally deserve every bit of it. Thank you for being the kind of person whose presence makes ordinary days feel like something worth remembering...</p>
+                <p class="signature">— with so much love, always</p>
+            </div>
+        </section>
+
+        <!-- Section 5: Wishes & Lilin -->
+        <section id="wishes" class="wishes-section">
+            <h2 class="section-title">Wishes for the <em>year ahead</em></h2>
+            <div class="wishes-grid">
+                <div class="wish-card"><p>Happy growing old dear, may all your dreams come true.</p></div>
+                <div class="wish-card"><p>May you always be happy, wherever and whenever..</p></div>
+                <div class="wish-card"><p>Thank you for being the best partner, babe. I hope your days are filled with happiness—and remember, keep being the amazing woman you are..</p></div>
+            </div>
+
+            <!-- Efek Tiup Lilin -->
+            <div class="candle-section">
+                <h2>Happy Birthday Sayang.</h2>
+                <div class="candles">
+                    <div class="candle lit">🕯️</div>
+                    <div class="candle lit">🕯️</div>
+                    <div class="candle lit">🕯️</div>
+                </div>
+                <button id="blow-btn">Make a wish & Blow Candles 🎂</button>
+            </div>
+        </section>
+    </div>
+<link rel="stylesheet" href="css 222.css"
+    <script src="JAVA SC.js"></script>
+</body>
+</html>
